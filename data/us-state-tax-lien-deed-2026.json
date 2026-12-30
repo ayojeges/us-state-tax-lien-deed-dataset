@@ -1,7 +1,7 @@
 {
  "title": "US State Tax Lien & Deed Investing Dataset 2026",
  "publisher": "LienSimple (taxliensimple.com)",
- "lastUpdated": "2026-07-02",
+ "lastUpdated": "2026-11-22",
  "methodology": "https://taxliensimple.com/dataset#methodology",
  "license": "Free to use with attribution to taxliensimple.com",
  "dimensions": {
@@ -24,9 +24,9 @@
    "investorAccessible": true,
    "maxRate": "12% bid-down",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "3yr min 10yr",
-   "statute": "Ala. Code §40-10-180",
-   "officialSource": "https://law.justia.com/codes/alabama/title-40/chapter-10/article-7/",
+   "redemptionPeriod": "4yr lien min, 10yr max; deed track 3yr",
+   "statute": "Ala. Code §§40-10-180 to 40-10-202 (foreclosure §40-10-197; redemption §40-10-193)",
+   "officialSource": "https://law.justia.com/codes/alabama/title-40/chapter-10/article-7/section-40-10-197/",
    "onlinePortals": [
     "RealAuction",
     "Bid4Assets"
@@ -43,7 +43,7 @@
     },
     "redemption": {
      "score": 3,
-     "reasoning": "Owner may redeem anytime; foreclosure only after 3yrs, cert expires at 10yrs"
+     "reasoning": "Owner may redeem until judgment; holder cannot file to foreclose until 4yrs after the sale (40-10-197(a)(1)); cert void at 10yrs. Deed-track sales redeem in 3yrs (40-10-120)"
     },
     "auctionAccess": {
      "score": 8,
@@ -63,7 +63,7 @@
     },
     "legalStability": {
      "score": 5,
-     "reasoning": "Lien-auction regime only since 2018 (40-10-180+), amended 2022; counties converting"
+     "reasoning": "Lien-auction regime only since 2018 (40-10-180+), amended 2022 and 2024 (40-10-197); counties converting"
     },
     "otcAvailability": {
      "score": 9,
@@ -71,6 +71,10 @@
     }
    },
    "sources": [
+    "https://law.justia.com/codes/alabama/title-40/chapter-10/article-7/section-40-10-197/",
+    "https://law.justia.com/codes/alabama/title-40/chapter-10/article-7/section-40-10-193/",
+    "https://law.justia.com/codes/alabama/title-40/chapter-10/article-5/section-40-10-120/",
+    "https://alison.legislature.state.al.us/code-of-alabama",
     "https://mobilecopropertytax.com/taxliensale/"
    ]
   },
@@ -80,10 +84,10 @@
    "system": "deed",
    "investorAccessible": false,
    "maxRate": "N/A",
-   "penaltyOrInterest": "interest",
-   "redemptionPeriod": "N/A",
-   "statute": "AS §29.45.300",
-   "officialSource": "https://www.akleg.gov/basis/statutes.asp#29.45.300",
+   "penaltyOrInterest": "both",
+   "redemptionPeriod": "1yr+ after municipality takes title; owner may repurchase up to 10yrs if unsold",
+   "statute": "AS §§29.45.330-29.45.480",
+   "officialSource": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=29.45.330&secEnd=29.45.480",
    "onlinePortals": [
     "Municipality sites"
    ],
@@ -127,7 +131,9 @@
     }
    },
    "sources": [
-    "https://www.muni.org/Departments/hlb/Pages/RESForeclosedProperties.aspx"
+    "https://www.muni.org/Departments/hlb/Pages/RESForeclosedProperties.aspx",
+    "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=29.45.330&secEnd=29.45.480",
+    "https://www.akleg.gov/basis/statutes.asp"
    ]
   },
   {
@@ -193,7 +199,7 @@
    "investorAccessible": true,
    "maxRate": "N/A",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "N/A",
+   "redemptionPeriod": "Until 4 p.m. the business day before the sale; none on or after sale date",
    "statute": "Ark. Code §26-37-101",
    "officialSource": "https://www.cosl.org/Home/Buyers",
    "onlinePortals": [
@@ -239,7 +245,8 @@
     }
    },
    "sources": [
-    "https://www.cosl.org/Home/Buyers"
+    "https://www.cosl.org/Home/Buyers",
+    "https://www.cosl.org/Home/Faq"
    ]
   },
   {
@@ -250,7 +257,7 @@
    "maxRate": "N/A (deed sale; delinquency penalties go to county, not buyer)",
    "penaltyOrInterest": "penalty",
    "redemptionPeriod": "None (terminates close of business last business day before sale, RTC 3707)",
-   "statute": "Cal. Rev. Tax. Code §3700",
+   "statute": "Cal. Rev. & Tax. Code §§3691, 3692, 3707, 3712",
    "officialSource": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=3707",
    "onlinePortals": [
     "Bid4Assets"
@@ -296,7 +303,9 @@
    },
    "sources": [
     "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=3691",
-    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=3707"
+    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=3707",
+    "https://codes.findlaw.com/ca/revenue-and-taxation-code/rtc-sect-3692/",
+    "https://codes.findlaw.com/ca/revenue-and-taxation-code/rtc-sect-3691/"
    ]
   },
   {
@@ -304,11 +313,11 @@
    "state": "Colorado",
    "system": "lien",
    "investorAccessible": true,
-   "maxRate": "Fed discount rate +9 pts, set each Sept 1 (14% for 2025); premium bids earn 0%",
+   "maxRate": "Fed discount rate +9 pts, set Sept 1: 13% for 2026 liens, 14% for 2025; premium bids earn 0%",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "3yr from sale before treasurer's deed application",
-   "statute": "CRS §39-12-101",
-   "officialSource": "https://www.co.routt.co.us/1004/Tax-Lien-Sale",
+   "redemptionPeriod": "Holder may apply for deed auction 3yrs after sale; owner redeems until deed issues",
+   "statute": "CRS §§39-11-115, 39-12-103, 39-11.5-101 to 39-11.5-116",
+   "officialSource": "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-39.pdf",
    "onlinePortals": [
     "RealAuction"
    ],
@@ -316,7 +325,7 @@
    "scores": {
     "effectiveYield": {
      "score": 4,
-     "reasoning": "14% (2025) rate but premium bids earn nothing and are not refunded"
+     "reasoning": "13% for 2026 liens (14% in 2025) but premium bids earn nothing and are not refunded"
     },
     "penaltyStructure": {
      "score": 3,
@@ -353,7 +362,10 @@
    },
    "sources": [
     "https://www.larimer.gov/treasurer/thirdparty/liens/sale",
-    "https://www.co.routt.co.us/1004/Tax-Lien-Sale"
+    "https://www.co.routt.co.us/1004/Tax-Lien-Sale",
+    "https://treasurer.elpasoco.com/?p=4128",
+    "https://leg.colorado.gov/sites/default/files/2024a_1056_signed.pdf",
+    "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-39.pdf"
    ]
   },
   {
@@ -364,8 +376,8 @@
    "maxRate": "18%/yr flat on total purchase price from sale date",
    "penaltyOrInterest": "interest",
    "redemptionPeriod": "6mo (60d if abandoned, by ordinance)",
-   "statute": "Conn. Gen. Stat. §12-195",
-   "officialSource": "https://codes.findlaw.com/ct/title-12-taxation/ct-gen-st-sect-12-157/",
+   "statute": "Conn. Gen. Stat. §12-157",
+   "officialSource": "https://www.cga.ct.gov/current/pub/chap_204.htm",
    "onlinePortals": [
     "Town sites"
    ],
@@ -410,7 +422,8 @@
    },
    "sources": [
     "https://codes.findlaw.com/ct/title-12-taxation/ct-gen-st-sect-12-157/",
-    "https://cttaxsales.com/"
+    "https://cttaxsales.com/",
+    "https://www.cga.ct.gov/current/pub/chap_204.htm"
    ]
   },
   {
@@ -418,10 +431,10 @@
    "state": "Delaware",
    "system": "redeemable-deed",
    "investorAccessible": true,
-   "maxRate": "15% penalty",
-   "penaltyOrInterest": "penalty",
+   "maxRate": "Monition sales: 15% of price. Kent/Sussex sales: 20% interest on purchase money",
+   "penaltyOrInterest": "both",
    "redemptionPeriod": "60d to 1yr",
-   "statute": "Del. Code tit.9 §8723",
+   "statute": "9 Del. C. §§8721-8730, 8771-8779",
    "officialSource": "https://delcode.delaware.gov/title9/c087/",
    "onlinePortals": [
     "Sheriff sites"
@@ -430,7 +443,7 @@
    "scores": {
     "effectiveYield": {
      "score": 8,
-     "reasoning": "15% flat premium inside a 60-day monition window; high annualized return"
+     "reasoning": "15% flat premium inside a 60-day monition window; Kent/Sussex pay 20% interest"
     },
     "penaltyStructure": {
      "score": 8,
@@ -466,7 +479,8 @@
     }
    },
    "sources": [
-    "https://delcode.delaware.gov/title9/c087/sc02/index.html"
+    "https://delcode.delaware.gov/title9/c087/sc02/index.html",
+    "https://delcode.delaware.gov/title9/c087/sc04/index.html"
    ]
   },
   {
@@ -476,8 +490,8 @@
    "investorAccessible": true,
    "maxRate": "18%/yr (1.5%/mo) fixed; premium bidding, no interest on surplus",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "6mo",
-   "statute": "DC Code §47-1330",
+   "redemptionPeriod": "Until right is barred; purchaser may sue to foreclose after 6mo",
+   "statute": "D.C. Code §§47-1334, 47-1346, 47-1348, 47-1370",
    "officialSource": "https://code.dccouncil.gov/us/dc/council/code/sections/47-1348",
    "onlinePortals": [
     "DC OTR"
@@ -523,7 +537,9 @@
    },
    "sources": [
     "https://code.dccouncil.gov/us/dc/council/code/sections/47-1348",
-    "https://www.antonlegal.com/blog/guide-to-perfecting-title-following-district-of-columbia-tax-sale-2/"
+    "https://www.antonlegal.com/blog/guide-to-perfecting-title-following-district-of-columbia-tax-sale-2/",
+    "https://code.dccouncil.gov/us/dc/council/code/sections/47-1370",
+    "https://code.dccouncil.gov/us/dc/council/code/sections/47-1330"
    ]
   },
   {
@@ -531,11 +547,11 @@
    "state": "Florida",
    "system": "lien",
    "investorAccessible": true,
-   "maxRate": "18% max 5% min",
+   "maxRate": "18% max, bid down in 0.25% steps; 5% minimum on redemption unless bid is 0%",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "2yr",
+   "redemptionPeriod": "Holder may apply for deed 2yrs after Apr 1 of issue year; certificate expires at 7yrs",
    "statute": "Fla. Stat. §197.432",
-   "officialSource": "https://www.flsenate.gov/laws/statutes/2024/197.432",
+   "officialSource": "https://www.flsenate.gov/Laws/Statutes/2026/197.172",
    "onlinePortals": [
     "RealAuction",
     "GrantStreet"
@@ -581,7 +597,11 @@
    },
    "sources": [
     "https://www.flsenate.gov/laws/statutes/2024/197.432",
-    "https://taxcollector.charlottecountyfl.gov/delinquent-tax"
+    "https://taxcollector.charlottecountyfl.gov/delinquent-tax",
+    "https://www.flsenate.gov/Laws/Statutes/2025/197.172",
+    "https://www.flsenate.gov/Laws/Statutes/2025/197.502",
+    "https://www.flsenate.gov/Laws/Statutes/2025/197.402",
+    "https://www.flsenate.gov/Laws/Statutes/2026/197.172"
    ]
   },
   {
@@ -589,9 +609,9 @@
    "state": "Georgia",
    "system": "redeemable-deed",
    "investorAccessible": true,
-   "maxRate": "20% penalty flat",
+   "maxRate": "20% of bid for year 1 or part, plus 10% for each later year or part (not flat)",
    "penaltyOrInterest": "penalty",
-   "redemptionPeriod": "12mo",
+   "redemptionPeriod": "12mo from sale, then until purchaser serves barment notice",
    "statute": "Ga. Code Ann. §48-4-42",
    "officialSource": "https://law.justia.com/codes/georgia/title-48/chapter-4/",
    "onlinePortals": [
@@ -638,7 +658,9 @@
    },
    "sources": [
     "https://www.accgov.com/1717/Right-of-Redemption",
-    "https://law.justia.com/codes/georgia/title-48/chapter-4/article-3/section-48-4-42/"
+    "https://law.justia.com/codes/georgia/title-48/chapter-4/article-3/section-48-4-42/",
+    "https://codes.findlaw.com/ga/title-48-revenue-and-taxation/ga-code-sect-48-4-42/",
+    "https://codes.findlaw.com/ga/title-48-revenue-and-taxation/ga-code-sect-48-4-45/"
    ]
   },
   {
@@ -646,11 +668,11 @@
    "state": "Hawaii",
    "system": "redeemable-deed",
    "investorAccessible": true,
-   "maxRate": "Up to 12%",
+   "maxRate": "Fixed 12%/yr on purchaser's amount plus costs",
    "penaltyOrInterest": "interest",
    "redemptionPeriod": "1yr",
-   "statute": "HRS §231-67",
-   "officialSource": "https://law.justia.com/codes/hawaii/title-14/chapter-231/section-231-67/",
+   "statute": "County codes (e.g. Kauai Co. Code §5A-5.6)",
+   "officialSource": "https://www.qpublic.net/hi/kauai/docs/Foreclosure%20Docs/COK%202026_TAX%20SALE%20INSTRUCTIONS%20AND%20FAQ'S.pdf",
    "onlinePortals": [
     "County sites"
    ],
@@ -695,7 +717,8 @@
    },
    "sources": [
     "https://www.mauicounty.gov/faq.aspx?TID=115",
-    "https://law.justia.com/codes/hawaii/title-14/chapter-231/section-231-67/"
+    "https://law.justia.com/codes/hawaii/title-14/chapter-231/section-231-67/",
+    "https://www.qpublic.net/hi/kauai/docs/Foreclosure%20Docs/COK%202026_TAX%20SALE%20INSTRUCTIONS%20AND%20FAQ'S.pdf"
    ]
   },
   {
@@ -705,9 +728,9 @@
    "investorAccessible": false,
    "maxRate": "N/A",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "N/A",
-   "statute": "Idaho Code §63-1001",
-   "officialSource": "https://legislature.idaho.gov/",
+   "redemptionPeriod": "Until 3yrs after delinquency; after tax deed, 14mo or until county sells",
+   "statute": "Idaho Code §§63-1005, 63-1007, 31-808",
+   "officialSource": "https://legislature.idaho.gov/statutesrules/idstat/Title63/T63CH10/SECT63-1007/",
    "onlinePortals": [
     "County sites"
    ],
@@ -723,7 +746,7 @@
     },
     "redemption": {
      "score": 2,
-     "reasoning": "Owner redemption ends when county deed auction opens; nothing recycles"
+     "reasoning": "Owner redeems until 3yrs after delinquency, then 14mo after deed; no investor yield period"
     },
     "auctionAccess": {
      "score": 2,
@@ -752,7 +775,10 @@
    },
    "sources": [
     "https://www.kcgov.us/528/Property-Tax-Sale",
-    "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch10/sect63-1005/"
+    "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch10/sect63-1005/",
+    "https://legislature.idaho.gov/statutesrules/idstat/Title31/T31CH8/SECT31-808/",
+    "https://legislature.idaho.gov/statutesrules/idstat/Title63/T63CH10/SECT63-1007/",
+    "https://legislature.idaho.gov/statutesrules/idstat/Title63/T63CH10/SECT63-1005/"
    ]
   },
   {
@@ -760,27 +786,27 @@
    "state": "Illinois",
    "system": "lien",
    "investorAccessible": true,
-   "maxRate": "9% max penalty bid per 6-month period (P.A. 102-363, eff. 1-1-2022)",
-   "penaltyOrInterest": "interest",
-   "redemptionPeriod": "1yr (vacant/commercial) to 2.5yr (default)",
-   "statute": "35 ILCS 200/21-215",
+   "maxRate": "9% max penalty bid per 6-month period (35 ILCS 200/21-215; P.A. 102-363)",
+   "penaltyOrInterest": "penalty",
+   "redemptionPeriod": "3yrs; 1yr vacant non-farm, 7+ unit, commercial, industrial. New text: certs issued 7-10-26 on",
+   "statute": "35 ILCS 200/21-190, 21-215, 21-350, 21-355",
    "officialSource": "https://ilga.gov/documents/legislation/ilcs/documents/003502000K21-215.htm",
    "onlinePortals": [
     "Bid4Assets"
    ],
-   "compositeScore": 5.1,
+   "compositeScore": 4.8,
    "scores": {
     "effectiveYield": {
-     "score": 7,
-     "reasoning": "Penalty repeats each 6mo (max 9%/period since 2022) but Cook bids near 0%"
+     "score": 6,
+     "reasoning": "Penalty repeats each 6mo (max 9%/period since 2022) but Cook bids near 0%; post-HB 4537 surplus rules reduce windfall upside"
     },
     "penaltyStructure": {
      "score": 7,
      "reasoning": "Full 6-month penalty tranche owed even if redeemed on day 1 of period"
     },
     "redemption": {
-     "score": 4,
-     "reasoning": "2.5yr default (1yr vacant/commercial); slow capital recycle"
+     "score": 3,
+     "reasoning": "3yr default (1yr vacant/commercial); new rules apply to certificates issued on or after Jul 10, 2026"
     },
     "auctionAccess": {
      "score": 5,
@@ -799,8 +825,8 @@
      "reasoning": "Strict take-notice/petition traps; sale-in-error can void the investment"
     },
     "legalStability": {
-     "score": 4,
-     "reasoning": "Max bid halved to 9% in 2022; post-Tyler litigation still reshaping code"
+     "score": 3,
+     "reasoning": "HB 4537 (Jul 2026) rewrote key collection provisions; post-Tyler surplus rules still settling; new regime untested in court"
     },
     "otcAvailability": {
      "score": 6,
@@ -809,7 +835,9 @@
    },
    "sources": [
     "https://ilga.gov/documents/legislation/ilcs/documents/003502000K21-215.htm",
-    "https://ilga.gov/documents/legislation/ilcs/documents/003502000K21-350.htm"
+    "https://ilga.gov/documents/legislation/ilcs/documents/003502000K21-350.htm",
+    "https://thechicagolandlawyer.com/2026/07/22/illinois-tax-sale-reform/",
+    "https://ilga.gov/documents/legislation/ilcs/documents/003502000K21-355.htm"
    ]
   },
   {
@@ -818,10 +846,10 @@
    "system": "lien",
    "investorAccessible": true,
    "maxRate": "10%/15% flat penalty on min bid + 5%/yr on overbid (premium bidding, not bid-down)",
-   "penaltyOrInterest": "interest",
+   "penaltyOrInterest": "both",
    "redemptionPeriod": "1yr",
-   "statute": "Ind. Code §6-1.1-24",
-   "officialSource": "https://taxsalewealth.com/indiana-tax-lien.html",
+   "statute": "IC 6-1.1-24; IC 6-1.1-25-4",
+   "officialSource": "https://www.in.gov/counties/monroe/Departments/auditor/tax-sale",
    "onlinePortals": [
     "Bid4Assets",
     "ZeusAuction"
@@ -867,7 +895,8 @@
    },
    "sources": [
     "https://taxsalewealth.com/indiana-tax-lien.html",
-    "https://law.justia.com/codes/indiana/title-6/article-1-1/chapter-25/section-6-1-1-25-4/"
+    "https://law.justia.com/codes/indiana/title-6/article-1-1/chapter-25/section-6-1-1-25-4/",
+    "https://www.in.gov/counties/monroe/Departments/auditor/tax-sale"
    ]
   },
   {
@@ -879,7 +908,7 @@
    "penaltyOrInterest": "interest",
    "redemptionPeriod": "1yr 9mo",
    "statute": "Iowa Code §447.1",
-   "officialSource": "https://www.legis.iowa.gov/",
+   "officialSource": "https://www.legis.iowa.gov/docs/code/447.1.pdf",
    "onlinePortals": [
     "County treasurer sites"
    ],
@@ -924,7 +953,8 @@
    },
    "sources": [
     "https://www.iowataxandtags.org/property-tax/tax-sale/",
-    "https://www.legis.iowa.gov/docs/code/447.pdf"
+    "https://www.legis.iowa.gov/docs/code/447.pdf",
+    "https://www.legis.iowa.gov/docs/code/447.1.pdf"
    ]
   },
   {
@@ -934,7 +964,7 @@
    "investorAccessible": false,
    "maxRate": "N/A",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "N/A",
+   "redemptionPeriod": "Owner may redeem before the sheriff's sale; foreclosure filed after Sept 1 of 2nd year",
    "statute": "K.S.A. §79-2801 (judicial foreclosure and sheriff's sale is the operative investor-facing statute)",
    "officialSource": "https://ksrevisor.gov/statutes/chapters/ch79/079_028_0001.html",
    "onlinePortals": [
@@ -981,7 +1011,9 @@
    },
    "sources": [
     "https://ksrevisor.gov/statutes/chapters/ch79/079_028_0001.html",
-    "https://www.snco.gov/counselor/tax_sale.php"
+    "https://www.snco.gov/counselor/tax_sale.php",
+    "https://www.ksrevisor.gov/statutes/chapters/ch79/079_028_0004.html",
+    "https://www.ksrevisor.gov/statutes/chapters/ch79/079_028_0003.html"
    ]
   },
   {
@@ -989,11 +1021,11 @@
    "state": "Kentucky",
    "system": "lien",
    "investorAccessible": true,
-   "maxRate": "12% simple interest flat, certs sold at face value — not bid down (KRS 134.125)",
+   "maxRate": "12% simple on the amount the buyer paid, whole months, paid by owner; not bid down",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "1yr",
-   "statute": "KRS §134.420",
-   "officialSource": "https://kentoncountykyclerk.com/delinquent-property-tax/",
+   "redemptionPeriod": "No fixed term; owner may pay until foreclosure; buyer may sue 1yr after delinquency",
+   "statute": "KRS §§134.125, 134.128, 134.129, 134.452, 134.490, 134.546",
+   "officialSource": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=53112",
    "onlinePortals": [
     "County sheriff sites"
    ],
@@ -1009,7 +1041,7 @@
     },
     "redemption": {
      "score": 5,
-     "reasoning": "1yr tolling before TPP suit (KRS 134.546); payoff possible until foreclosure"
+     "reasoning": "No fixed redemption term; owner pays until foreclosure; buyer waits 1yr from delinquency to sue (KRS 134.546)"
     },
     "auctionAccess": {
      "score": 4,
@@ -1039,7 +1071,11 @@
    "sources": [
     "https://kentoncountykyclerk.com/delinquent-property-tax/",
     "https://laruecountyky.gov/departments/county-attorney/delinquent-property-tax-collection/",
-    "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=53112"
+    "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=53112",
+    "https://codes.findlaw.com/ky/title-xi-revenue-and-taxation/ky-rev-st-sect-134-125/",
+    "https://codes.findlaw.com/ky/title-xi-revenue-and-taxation/ky-rev-st-sect-134-546/",
+    "https://codes.findlaw.com/ky/title-xi-revenue-and-taxation/ky-rev-st-sect-134-128/",
+    "https://codes.findlaw.com/ky/title-xi-revenue-and-taxation/ky-rev-st-sect-134-420/"
    ]
   },
   {
@@ -1048,10 +1084,10 @@
    "system": "lien",
    "investorAccessible": true,
    "maxRate": "Bid-down monthly interest 1% to 0.7% (12% to 8.4%/yr) + flat 5% penalty (system eff. 1/1/2026)",
-   "penaltyOrInterest": "interest",
-   "redemptionPeriod": "3yr",
-   "statute": "Unverified: 2024 overhaul act (eff. 1/1/2026) rewrote the tax sale articles; statute text could not be fetched (Justia 403), so exact section not confirmed",
-   "officialSource": "https://jurisdeed.com/blog/major-overhaul-for-louisiana-tax-lien-investors--what-you-need-to-know",
+   "penaltyOrInterest": "both",
+   "redemptionPeriod": "None for post-2026 liens; owner pays termination price until suit ends; holder waits 3yrs to sue",
+   "statute": "La. R.S. 47:2127, 2154, 2243, 2266.1, 2241.1",
+   "officialSource": "https://www.legis.la.gov/legis/LawPrint.aspx?d=631549",
    "onlinePortals": [
     "RealAuction",
     "Bid4Assets"
@@ -1068,7 +1104,7 @@
     },
     "redemption": {
      "score": 2,
-     "reasoning": "3yr redemption window locks capital for years"
+     "reasoning": "Owner can pay off anytime; holder waits 3yrs to sue; claim perempts at 7yrs, so capital stays locked"
     },
     "auctionAccess": {
      "score": 6,
@@ -1096,19 +1132,23 @@
     }
    },
    "sources": [
-    "https://jurisdeed.com/blog/major-overhaul-for-louisiana-tax-lien-investors--what-you-need-to-know"
+    "https://jurisdeed.com/blog/major-overhaul-for-louisiana-tax-lien-investors--what-you-need-to-know",
+    "https://www.legis.la.gov/legis/LawPrint.aspx?d=631514",
+    "https://www.legis.la.gov/legis/LawPrint.aspx?d=1388659",
+    "https://www.legis.la.gov/legis/LawPrint.aspx?d=631610",
+    "https://www.legis.la.gov/legis/LawPrint.aspx?d=631549"
    ]
   },
   {
    "slug": "maine",
    "state": "Maine",
-   "system": "deed",
+   "system": "hybrid",
    "investorAccessible": false,
    "maxRate": "N/A",
    "penaltyOrInterest": "interest",
    "redemptionPeriod": "18mo",
-   "statute": "36 MRS §942",
-   "officialSource": "https://legislature.maine.gov/",
+   "statute": "36 MRS §§942, 943, 943-C, 505",
+   "officialSource": "https://legislature.maine.gov/statutes/36/title36sec943.html",
    "onlinePortals": [
     "Municipality sites"
    ],
@@ -1160,27 +1200,27 @@
    "state": "Maryland",
    "system": "lien",
    "investorAccessible": true,
-   "maxRate": "6-18%/yr, set per county (Balt City 18%, Anne Arundel 18%, Balt County 12%, Allegany 6%)",
+   "maxRate": "6% statutory default; counties and cities set their own (Balt City 18% non-owner-occupied)",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "Redeemable until foreclosure decree; suit filable after 6mo (9mo Balt City owner-occupied)",
-   "statute": "Md. Code Tax-Prop. §14-801",
+   "redemptionPeriod": "Until right is foreclosed; suit after 6mo (9mo owner-occupied); cert void if no suit in 2yrs",
+   "statute": "Md. Code Tax-Prop. §§14-817, 14-820, 14-827, 14-833",
    "officialSource": "https://dat.maryland.gov/pages/tax-sale-information.aspx",
    "onlinePortals": [
     "RealAuction"
    ],
-   "compositeScore": 5.7,
+   "compositeScore": 5.6,
    "scores": {
     "effectiveYield": {
-     "score": 6,
-     "reasoning": "Up to 18% county-set, but premium bids earn 0% in big-county sales"
+     "score": 5,
+     "reasoning": "6% statutory default, county-set (Balt City 18%); premium bids earn 0%"
     },
     "penaltyStructure": {
      "score": 4,
-     "reasoning": "Interest-only redemption at 6-18%/yr; no flat day-1 penalty"
+     "reasoning": "Interest-only redemption at the county-set rate (6% default); no flat day-1 penalty"
     },
     "redemption": {
      "score": 8,
-     "reasoning": "Foreclosure filable 6mo after sale (9mo Balt City); capital recycles fast"
+     "reasoning": "Foreclosure filable 6mo after sale (9mo owner-occupied); capital recycles fast"
     },
     "auctionAccess": {
      "score": 7,
@@ -1208,7 +1248,10 @@
     }
    },
    "sources": [
-    "https://dat.maryland.gov/pages/tax-sale-information.aspx"
+    "https://dat.maryland.gov/pages/tax-sale-information.aspx",
+    "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtp&section=14-820&enactments=false",
+    "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtp&section=14-833&enactments=false",
+    "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtp&section=14-817&enactments=false"
    ]
   },
   {
@@ -1218,8 +1261,8 @@
    "investorAccessible": false,
    "maxRate": "8% per annum on tax titles (MGL c.60 §62; cut from 16% for titles after 11/1/2024)",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "12mo wait before Land Court foreclosure petition; redeemable until decree",
-   "statute": "MGL ch.60 §1",
+   "redemptionPeriod": "Holder may petition Land Court after 12mo; owner redeems any time before petition is filed",
+   "statute": "M.G.L. c.60 §§53, 62, 65",
    "officialSource": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIX/Chapter60/Section65",
    "onlinePortals": [
     "Municipality sites"
@@ -1265,7 +1308,8 @@
    },
    "sources": [
     "https://malegislature.gov/laws/generallaws/parti/titleix/chapter60/section62",
-    "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIX/Chapter60/Section65"
+    "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIX/Chapter60/Section65",
+    "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIX/Chapter60/Section62"
    ]
   },
   {
@@ -1331,8 +1375,8 @@
    "investorAccessible": false,
    "maxRate": "N/A",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "3yr from tax-judgment sale to the state (1yr for certain targeted/non-homestead classes) per Minn. Stat. 281.17",
-   "statute": "Minn. Stat. §279.01",
+   "redemptionPeriod": "3yrs from sale to the state; 1yr for targeted-community non-homestead and waste-disposal lands",
+   "statute": "Minn. Stat. §§281.17, 282.005, 279.01",
    "officialSource": "https://www.revisor.mn.gov/statutes/cite/281.17",
    "onlinePortals": [
     "County sites"
@@ -1383,13 +1427,13 @@
   {
    "slug": "mississippi",
    "state": "Mississippi",
-   "system": "lien",
+   "system": "redeemable-deed",
    "investorAccessible": true,
    "maxRate": "18%/yr (1.5%/mo) on face value; premium/overbid amounts earn 0% and are forfeited",
    "penaltyOrInterest": "interest",
    "redemptionPeriod": "2yr",
-   "statute": "Miss. Code §27-41-1",
-   "officialSource": "https://govease.helpscoutdocs.com/article/130-mississippi-tax-sale-overview",
+   "statute": "Miss. Code §§27-41-59, 27-41-77, 27-45-1, 27-45-3",
+   "officialSource": "https://codes.findlaw.com/ms/title-27-taxation-and-finance/ms-code-sect-27-45-3/",
    "onlinePortals": [
     "Chancery clerk sites"
    ],
@@ -1401,7 +1445,7 @@
     },
     "penaltyStructure": {
      "score": 5,
-     "reasoning": "Interest accrues monthly, so day-1 redemption pays very little"
+     "reasoning": "Interest accrues monthly, so day-1 redemption pays little; the 5% damages go to the county, not the buyer"
     },
     "redemption": {
      "score": 5,
@@ -1433,7 +1477,11 @@
     }
    },
    "sources": [
-    "https://govease.helpscoutdocs.com/article/130-mississippi-tax-sale-overview"
+    "https://govease.helpscoutdocs.com/article/130-mississippi-tax-sale-overview",
+    "https://codes.findlaw.com/ms/title-27-taxation-and-finance/ms-code-sect-27-45-3/",
+    "https://codes.findlaw.com/ms/title-27-taxation-and-finance/ms-code-sect-27-45-1/",
+    "https://codes.findlaw.com/ms/title-27-taxation-and-finance/ms-code-sect-27-41-77/",
+    "https://codes.findlaw.com/ms/title-27-taxation-and-finance/ms-code-sect-27-41-1/"
    ]
   },
   {
@@ -1441,11 +1489,11 @@
    "state": "Missouri",
    "system": "lien",
    "investorAccessible": true,
-   "maxRate": "Up to 10%",
+   "maxRate": "Up to 10% on taxes plus costs, set in the certificate; premium earns 0%; later taxes earn 8%",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "1yr",
+   "redemptionPeriod": "Absolute right for 1yr after sale, then until the buyer gets the deed",
    "statute": "§140.340 RSMo",
-   "officialSource": "https://revisor.mo.gov/",
+   "officialSource": "https://revisor.mo.gov/main/OneSection.aspx?section=140.340",
    "onlinePortals": [
     "Bid4Assets"
    ],
@@ -1489,7 +1537,8 @@
     }
    },
    "sources": [
-    "https://revisor.mo.gov/main/OneSection.aspx?section=140.340"
+    "https://revisor.mo.gov/main/OneSection.aspx?section=140.340",
+    "https://revisor.mo.gov/main/OneSection.aspx?section=140.190"
    ]
   },
   {
@@ -1497,27 +1546,27 @@
    "state": "Montana",
    "system": "lien",
    "investorAccessible": true,
-   "maxRate": "10%/yr (5/6 of 1% per month, accrues daily) + flat 2% delinquency penalty; no bid-down",
+   "maxRate": "10%/yr (5/6 of 1% a month) on the amount paid to the county; the 2% penalty goes to the county, not the buyer",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "3yr from lien attachment (habitable dwelling/commercial) or 2yr (bare land)",
-   "statute": "Mont. Code Ann. §15-17-125 (lien attachment) and §15-17-323 (assignment to investors)",
+   "redemptionPeriod": "By first working day of August, 3yrs after lien attaches; 2yrs only for some special-assessment lots",
+   "statute": "Mont. Code Ann. §§15-16-102, 15-17-125, 15-17-323, 15-18-111, 15-18-114",
    "officialSource": "https://mca.legmt.gov/bills/mca/title_0150/chapter_0170/part_0030/section_0230/0150-0170-0030-0230.html",
    "onlinePortals": [
     "County treasurer sites"
    ],
-   "compositeScore": 5.7,
+   "compositeScore": 5.3,
    "scores": {
     "effectiveYield": {
-     "score": 5,
-     "reasoning": "Full 10%/yr + 2% penalty at face via assignment; no bid-down erosion"
+     "score": 4,
+     "reasoning": "10%/yr on the amount paid at face via assignment; the 2% penalty goes to the county, not the buyer"
     },
     "penaltyStructure": {
-     "score": 4,
-     "reasoning": "Flat 2% penalty plus 10% simple interest"
+     "score": 2,
+     "reasoning": "No investor penalty: 2% goes to the county; buyer earns 10% simple interest only"
     },
     "redemption": {
      "score": 2,
-     "reasoning": "3yr redemption (2yr bare land) locks capital"
+     "reasoning": "3yr redemption locks capital (2yr only for some special-assessment lots)"
     },
     "auctionAccess": {
      "score": 5,
@@ -1546,7 +1595,9 @@
    },
    "sources": [
     "https://blainecounty-mt.gov/wp-content/uploads/2025/09/Tax-Liens-Assignments-Deeds-Info.pdf",
-    "https://mca.legmt.gov/bills/mca/title_0150/chapter_0170/part_0030/section_0230/0150-0170-0030-0230.html"
+    "https://mca.legmt.gov/bills/mca/title_0150/chapter_0170/part_0030/section_0230/0150-0170-0030-0230.html",
+    "https://mca.legmt.gov/bills/mca/title_0150/chapter_0180/part_0010/section_0140/0150-0180-0010-0140.html",
+    "https://mca.legmt.gov/bills/mca/title_0150/chapter_0180/part_0010/section_0110/0150-0180-0010-0110.html"
    ]
   },
   {
@@ -1554,9 +1605,9 @@
    "state": "Nebraska",
    "system": "lien",
    "investorAccessible": true,
-   "maxRate": "14% flat (bidding is by round-robin or undivided-percentage under §77-1807; the rate itself is never bid down)",
+   "maxRate": "14% a year on the full certificate sum plus later taxes paid, paid by owner; not bid down",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "3yr",
+   "redemptionPeriod": "Ends when buyer applies for deed; earliest 3yrs after sale (2yrs for land-bank vacant property)",
    "statute": "Neb. Rev. Stat. §77-1801",
    "officialSource": "https://nebraskalegislature.gov/laws/statutes.php?statute=77-1807",
    "onlinePortals": [
@@ -1574,7 +1625,7 @@
     },
     "redemption": {
      "score": 2,
-     "reasoning": "3-yr redemption before deed application (77-1837); capital locked long"
+     "reasoning": "Deed application opens 3yrs after sale (77-1837); redemption ends then, so capital is locked long"
     },
     "auctionAccess": {
      "score": 3,
@@ -1603,7 +1654,9 @@
    },
    "sources": [
     "https://nebraskalegislature.gov/laws/statutes.php?statute=77-1807",
-    "https://law.justia.com/codes/nebraska/chapter-77/statute-77-1824/"
+    "https://law.justia.com/codes/nebraska/chapter-77/statute-77-1824/",
+    "https://nebraskalegislature.gov/laws/statutes.php?statute=45-104.01",
+    "https://nebraskalegislature.gov/laws/statutes.php?statute=77-1837"
    ]
   },
   {
@@ -1613,9 +1666,9 @@
    "investorAccessible": false,
    "maxRate": "N/A",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "N/A",
-   "statute": "NRS §361.585",
-   "officialSource": "https://www.leg.state.nv.us/",
+   "redemptionPeriod": "2yrs after 1st Monday of June of certificate year (1yr abandoned); can pay until 3 business days pre-sale",
+   "statute": "NRS §§361.570, 361.585, 361.595, 361.610",
+   "officialSource": "https://www.leg.state.nv.us/nrs/nrs-361.html",
    "onlinePortals": [
     "County sites"
    ],
@@ -1659,7 +1712,8 @@
     }
    },
    "sources": [
-    "https://law.justia.com/codes/nevada/chapter-361/statute-361-585/"
+    "https://law.justia.com/codes/nevada/chapter-361/statute-361-585/",
+    "https://www.leg.state.nv.us/nrs/nrs-361.html"
    ]
   },
   {
@@ -1667,10 +1721,10 @@
    "state": "New Hampshire",
    "system": "lien",
    "investorAccessible": false,
-   "maxRate": "Up to 14%",
+   "maxRate": "Flat 14%/yr on the whole lien amount; paid to the lienholder, normally the town",
    "penaltyOrInterest": "interest",
    "redemptionPeriod": "2yr (tax deed issues 2 years after lien execution, RSA 80:76)",
-   "statute": "RSA §80:1",
+   "statute": "RSA 80:61, 80:69, 80:76, 80:80",
    "officialSource": "https://gc.nh.gov/rsa/html/v/80/80-76.htm",
    "onlinePortals": [
     "Town sites"
@@ -1725,11 +1779,11 @@
    "state": "New Jersey",
    "system": "lien",
    "investorAccessible": true,
-   "maxRate": "18% premium system",
-   "penaltyOrInterest": "interest",
-   "redemptionPeriod": "6mo to 2yr",
-   "statute": "NJSA §54:5-1",
-   "officialSource": "https://www.njleg.state.nj.us/",
+   "maxRate": "Bid down from 18% to 0%, then cash premium (earns 0%); plus 2/4/6% redemption penalty to holder",
+   "penaltyOrInterest": "both",
+   "redemptionPeriod": "Until foreclosure judgment is final; private holder may sue 2yrs after sale (municipal 6mo)",
+   "statute": "N.J.S.A. 54:5-32, 54:5-33, 54:5-58, 54:5-86, 54:5-87",
+   "officialSource": "https://www.nj.gov/dca/dlgs/programs/tax_collector_docs/elements_of_tax_sales_nj.pdf",
    "onlinePortals": [
     "RealAuction",
     "Bid4Assets"
@@ -1775,7 +1829,9 @@
    },
    "sources": [
     "https://www.metrickesq.com/blog/new-jersey-tax-sale-foreclosure-timeline/",
-    "https://www.hopewelltwp.org/280/Redemption-More-Information"
+    "https://www.hopewelltwp.org/280/Redemption-More-Information",
+    "https://www.stewart.com/-/media/files/stewartdotcom/pdfs/states/new-jersey/seminar-materials/nk2thecurrentstateoftaxsaleforeclosurelawinnjjune162026.pdf",
+    "https://www.nj.gov/dca/dlgs/programs/tax_collector_docs/elements_of_tax_sales_nj.pdf"
    ]
   },
   {
@@ -1785,9 +1841,9 @@
    "investorAccessible": false,
    "maxRate": "N/A",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "N/A",
-   "statute": "NMSA §7-38-1",
-   "officialSource": "https://nmonesource.com/",
+   "redemptionPeriod": "None after the sale (state Taxation and Revenue FAQ)",
+   "statute": "NMSA §§7-38-65, 7-38-67, 7-38-70",
+   "officialSource": "https://www.tax.newmexico.gov/businesses/property-tax-overview/delinquent-property-tax-auctions/",
    "onlinePortals": [
     "County sites"
    ],
@@ -1803,7 +1859,7 @@
     },
     "redemption": {
      "score": 2,
-     "reasoning": "no post-sale redemption; only 2-yr court challenge window (7-38-70)"
+     "reasoning": "No post-sale owner redemption per state FAQ; sale notices flag a 120-day federal (IRS) right"
     },
     "auctionAccess": {
      "score": 3,
@@ -1840,11 +1896,11 @@
    "state": "New York",
    "system": "hybrid",
    "investorAccessible": true,
-   "maxRate": "Varies by venue: Nassau County liens up to 10% of purchase price per 6-month period (first 24 months); NYC 6-16% tiered but sold only to an institutional trust; most counties sell deeds, not liens",
+   "maxRate": "Nassau: up to 10% of price per 6mo for 24mo, part owed to county; most areas sell deeds, not liens",
    "penaltyOrInterest": "interest",
    "redemptionPeriod": "2yr",
-   "statute": "NY RPTL Art. 11 (§§1100-1194; redemption at §1110)",
-   "officialSource": "https://law.justia.com/codes/new-york/rpt/article-11/title-2/1110/",
+   "statute": "NY RPTL Art. 11 (§1110); Nassau Co. Admin. Code §§5-39.0, 5-40.0",
+   "officialSource": "https://www.nassaucountyny.gov/527/Annual-Tax-Lien-Sale",
    "onlinePortals": [
     "Bid4Assets",
     "County sites"
@@ -1853,7 +1909,7 @@
    "scores": {
     "effectiveYield": {
      "score": 3,
-     "reasoning": "retail lien buying ~limited to Nassau (10%/6-mo); NYC bulk trust; most counties deed"
+     "reasoning": "Only Nassau sells liens to retail: up to 10%/6mo but part (Differential Lien) goes to the county"
     },
     "penaltyStructure": {
      "score": 3,
@@ -1891,7 +1947,9 @@
    "sources": [
     "https://www.nassaucountyny.gov/528/Notice-to-Tax-Lien-Purchasers",
     "https://law.justia.com/codes/new-york/rpt/article-11/title-2/1110/",
-    "https://www.nyc.gov/site/finance/property/property-lien-sales.page"
+    "https://www.nyc.gov/site/finance/property/property-lien-sales.page",
+    "https://codes.findlaw.com/ny/real-property-tax-law/rpt-sect-1110/",
+    "https://www.nassaucountyny.gov/527/Annual-Tax-Lien-Sale"
    ]
   },
   {
@@ -1901,7 +1959,7 @@
    "investorAccessible": false,
    "maxRate": "N/A",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "N/A",
+   "redemptionPeriod": "Owner may pay any time before the foreclosure sale is confirmed; none after",
    "statute": "NCGS §§105-374 (mortgage-style foreclosure) and 105-375 (in rem foreclosure) - these govern tax foreclosure of real property; §105-368 is attachment/garnishment of personal property",
    "officialSource": "https://www.ncleg.net/enactedlegislation/statutes/html/bysection/chapter_105/gs_105-374.html",
    "onlinePortals": [
@@ -1948,7 +2006,8 @@
    },
    "sources": [
     "https://www.ncleg.net/enactedlegislation/statutes/html/bysection/chapter_105/gs_105-374.html",
-    "https://www.ncleg.net/enactedlegislation/statutes/html/bysection/chapter_105/gs_105-375.html"
+    "https://www.ncleg.net/enactedlegislation/statutes/html/bysection/chapter_105/gs_105-375.html",
+    "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_105/GS_105-374.html"
    ]
   },
   {
@@ -1958,7 +2017,7 @@
    "investorAccessible": false,
    "maxRate": "N/A",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "N/A",
+   "redemptionPeriod": "Until Oct 1 foreclosure date; after county deed, owner or family may repurchase while county holds title",
    "statute": "NDCC ch. 57-28 (§57-28-01, foreclosure of tax lien / county tax deed) - private lien sales abolished in 1999",
    "officialSource": "https://ndlegis.gov/cencode/t57c28.pdf",
    "onlinePortals": [
@@ -2012,40 +2071,40 @@
    "slug": "ohio",
    "state": "Ohio",
    "system": "lien",
-   "investorAccessible": false,
-   "maxRate": "18% - public auctions start bidding at 18% simple interest bid down in 0.25% increments (ORC 5721.32); negotiated bulk sales set rate up to 18% (ORC 5721.33)",
+   "investorAccessible": true,
+   "maxRate": "Public auction starts at 18% simple, bid down in 0.25% steps to 0%; negotiated sales: rate set by the county treasurer (no 18% cap in 5721.33)",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "Varies",
+   "redemptionPeriod": "Treasurer sets 3 to 6yr certificate period; owner may redeem until court confirms foreclosure sale",
    "statute": "ORC §5721.30",
    "officialSource": "https://codes.ohio.gov/ohio-revised-code/section-5721.32",
    "onlinePortals": [
     "Limited"
    ],
-   "compositeScore": 2.8,
+   "compositeScore": 3.6,
    "scores": {
     "effectiveYield": {
-     "score": 2,
-     "reasoning": "certs sold mostly in negotiated bulk deals to funds; retail lien market effectively nonexistent"
+     "score": 3,
+     "reasoning": "18% starting rate bid down at public auctions; many counties use negotiated bulk sales instead"
     },
     "penaltyStructure": {
-     "score": 2,
-     "reasoning": "18% cert rate exists but retail can't buy in; nothing accrues to retail"
+     "score": 4,
+     "reasoning": "Redemption pays the greater of certificate-rate interest or 6% of the purchase price (5721.30)"
     },
     "redemption": {
      "score": 4,
-     "reasoning": "owner may redeem until cert foreclosure completes; moderate hold for cert owners"
+     "reasoning": "Treasurer sets a 3 to 6yr certificate period; owner may redeem until foreclosure sale is confirmed"
     },
     "auctionAccess": {
-     "score": 1,
-     "reasoning": "large counties use negotiated bulk sales (5721.33); public auctions rare"
+     "score": 3,
+     "reasoning": "Public auctions open to any registered bidder (5721.32); access varies by county treasurer"
     },
     "competition": {
      "score": 2,
      "reasoning": "institutional lockup of certificate inventory in eligible counties"
     },
     "capitalFloor": {
-     "score": 1,
-     "reasoning": "bulk portfolios run to millions; retail cert market doesn't exist"
+     "score": 3,
+     "reasoning": "$500 registration at public auctions; negotiated sales are bulk portfolios for eligible buyers"
     },
     "processRisk": {
      "score": 4,
@@ -2057,11 +2116,13 @@
     },
     "otcAvailability": {
      "score": 2,
-     "reasoning": "no OTC certificates; retail cert market doesn't exist in OH"
+     "reasoning": "No OTC certificate program found; public auctions open to registered bidders"
     }
    },
    "sources": [
-    "https://codes.ohio.gov/ohio-revised-code/section-5721.32"
+    "https://codes.ohio.gov/ohio-revised-code/section-5721.32",
+    "https://codes.ohio.gov/ohio-revised-code/section-5721.30",
+    "https://codes.ohio.gov/ohio-revised-code/section-5721.38"
    ]
   },
   {
@@ -2072,8 +2133,8 @@
    "maxRate": "N/A",
    "penaltyOrInterest": "interest",
    "redemptionPeriod": "None post-sale (owner may redeem only before resale auction begins)",
-   "statute": "68 OS §3101",
-   "officialSource": "https://www.oklahomacounty.org/elected-offices/treasurer",
+   "statute": "68 O.S. §§3105, 3113, 3125-3131",
+   "officialSource": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB1663%20ENR.PDF",
    "onlinePortals": [
     "County sites"
    ],
@@ -2118,7 +2179,8 @@
    },
    "sources": [
     "https://www.oklahomacounty.org/elected-offices/treasurer",
-    "https://www.oklahomacounty.org/Portals/0/Images/Treasurer/2025%20resale%20instructions.pdf"
+    "https://www.oklahomacounty.org/Portals/0/Images/Treasurer/2025%20resale%20instructions.pdf",
+    "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB1663%20ENR.PDF"
    ]
   },
   {
@@ -2127,10 +2189,10 @@
    "system": "deed",
    "investorAccessible": false,
    "maxRate": "N/A",
-   "penaltyOrInterest": "interest",
-   "redemptionPeriod": "N/A",
-   "statute": "ORS §312.010",
-   "officialSource": "https://www.oregonlegislature.gov/",
+   "penaltyOrInterest": "both",
+   "redemptionPeriod": "2yrs from foreclosure judgment while county holds property (shorter for waste or abandonment)",
+   "statute": "ORS §§312.010, 312.120, 312.200",
+   "officialSource": "https://www.oregonlegislature.gov/bills_laws/ors/ors312.html",
    "onlinePortals": [
     "County tax collector sites"
    ],
@@ -2174,7 +2236,10 @@
     }
    },
    "sources": [
-    "https://oregon.public.law/statutes/ors_312.120"
+    "https://oregon.public.law/statutes/ors_312.120",
+    "https://oregon.public.law/statutes/ors_312.200",
+    "https://oregon.public.law/statutes/ors_312.010",
+    "https://www.oregonlegislature.gov/bills_laws/ors/ors312.html"
    ]
   },
   {
@@ -2184,9 +2249,9 @@
    "investorAccessible": false,
    "maxRate": "N/A",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "N/A",
+   "redemptionPeriod": "Owner may pay until the sale; none after (Philadelphia and Allegheny follow other acts)",
    "statute": "72 PS §5860.101",
-   "officialSource": "https://www.legis.state.pa.us/",
+   "officialSource": "https://www.legis.state.pa.us/WU01/LI/LI/US/PDF/1947/0/0542..PDF",
    "onlinePortals": [
     "Tax claim bureau sites"
    ],
@@ -2230,7 +2295,8 @@
     }
    },
    "sources": [
-    "https://www.westmorelandcountypa.gov/165/Annual-Upset-Tax-Sale"
+    "https://www.westmorelandcountypa.gov/165/Annual-Upset-Tax-Sale",
+    "https://www.legis.state.pa.us/WU01/LI/LI/US/PDF/1947/0/0542..PDF"
    ]
   },
   {
@@ -2238,23 +2304,23 @@
    "state": "Rhode Island",
    "system": "redeemable-deed",
    "investorAccessible": true,
-   "maxRate": "10% flat penalty if redeemed within 6mo, +1%/mo after (16% at 1yr)",
-   "penaltyOrInterest": "interest",
-   "redemptionPeriod": "1yr",
+   "maxRate": "Penalty 10% of price (first 6mo) +1%/mo after, plus 1%/mo interest: about 28% at 12 months",
+   "penaltyOrInterest": "both",
+   "redemptionPeriod": "Until a petition to foreclose is filed; petition allowed 1yr after sale",
    "statute": "RIGL §44-9-1",
    "officialSource": "https://webserver.rilegislature.gov/Statutes/TITLE44/44-9/44-9-19.htm",
    "onlinePortals": [
     "Town tax collector sites"
    ],
-   "compositeScore": 5.4,
+   "compositeScore": 5.6,
    "scores": {
     "effectiveYield": {
-     "score": 7,
-     "reasoning": "10% flat penalty <=6mo (~20% annualized); +1%/mo after, 16% at 1yr"
+     "score": 8,
+     "reasoning": "10% penalty (+1%/mo after 6mo) plus 1%/mo interest; about 28% of price at 12 months"
     },
     "penaltyStructure": {
      "score": 8,
-     "reasoning": "Flat 10% of purchase price even on day-1 redemption (44-9-19)"
+     "reasoning": "Flat 10% of purchase price even on day-1 redemption (44-9-19), plus 1%/mo interest"
     },
     "redemption": {
      "score": 7,
@@ -2287,7 +2353,9 @@
    },
    "sources": [
     "https://webserver.rilegislature.gov/Statutes/TITLE44/44-9/44-9-19.htm",
-    "https://webserver.rilegislature.gov/Statutes/TITLE44/44-9/44-9-21.htm"
+    "https://webserver.rilegislature.gov/Statutes/TITLE44/44-9/44-9-21.htm",
+    "https://webserver.rilegislature.gov/Statutes/TITLE44/44-9/44-9-25.htm",
+    "https://webserver.rilegislature.gov/Statutes/TITLE44/44-9/44-9-8.htm"
    ]
   },
   {
@@ -2295,11 +2363,11 @@
    "state": "South Carolina",
    "system": "redeemable-deed",
    "investorAccessible": true,
-   "maxRate": "Up to 12%",
+   "maxRate": "12% of bid as a lump sum stepping up by quarter (3/6/9/12%), not a yearly rate",
    "penaltyOrInterest": "interest",
    "redemptionPeriod": "12mo",
    "statute": "SC Code §12-51-40",
-   "officialSource": "https://www.scstatehouse.gov/",
+   "officialSource": "https://www.scstatehouse.gov/code/t12c051.php",
    "onlinePortals": [
     "County treasurer sites"
    ],
@@ -2353,8 +2421,8 @@
    "investorAccessible": false,
    "maxRate": "10% max, bid down (SDCL 10-23-8)",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "3yr uniform (SDCL 10-25-1)",
-   "statute": "SDCL §10-23-1",
+   "redemptionPeriod": "Any time before tax deed issues; holder may start deed process 3yrs after sale, must within 6yrs",
+   "statute": "SDCL §§10-23-7, 10-23-8, 10-23-28.1, 10-24-1, 10-25-1",
    "officialSource": "https://sdlegislature.gov/api/Statutes/Statute/10-23-28.1",
    "onlinePortals": [
     "County treasurer sites"
@@ -2371,7 +2439,7 @@
     },
     "redemption": {
      "score": 2,
-     "reasoning": "3yr town/4yr rural before deed steps; slow capital recycle"
+     "reasoning": "Owner redeems until deed issues; holder waits 3yrs from sale to start the deed process"
     },
     "auctionAccess": {
      "score": 2,
@@ -2401,7 +2469,9 @@
    "sources": [
     "https://sdlegislature.gov/api/Statutes/Statute/10-23-8",
     "https://sdlegislature.gov/api/Statutes/Statute/10-23-28.1",
-    "https://www.taxsaleresources.com/state/south-dakota"
+    "https://www.taxsaleresources.com/state/south-dakota",
+    "https://sdlegislature.gov/api/Statutes/Statute/10-25-1",
+    "https://sdlegislature.gov/api/Statutes/Statute/10-23-1"
    ]
   },
   {
@@ -2457,7 +2527,8 @@
     }
    },
    "sources": [
-    "https://www.ctas.tennessee.edu/eli/redemption"
+    "https://www.ctas.tennessee.edu/eli/redemption",
+    "https://www.ctas.tennessee.edu/eli/collection-delinquent-real-property-taxes"
    ]
   },
   {
@@ -2465,11 +2536,11 @@
    "state": "Texas",
    "system": "redeemable-deed",
    "investorAccessible": true,
-   "maxRate": "25% flat premium yr-1 / 50% yr-2 (homestead-ag); 25% within 180d for other property",
+   "maxRate": "Homestead, ag or mineral: 25% yr 1, 50% yr 2. Other property: 25% within 180d. Paid to buyer",
    "penaltyOrInterest": "penalty",
    "redemptionPeriod": "180d/2yr",
    "statute": "Tex. Prop. Tax Code §34.21",
-   "officialSource": "https://texas.public.law/statutes/tex._tax_code_section_34.21",
+   "officialSource": "https://statutes.capitol.texas.gov/Docs/TX/htm/TX.34.htm",
    "onlinePortals": [
     "RealAuction"
    ],
@@ -2513,7 +2584,9 @@
     }
    },
    "sources": [
-    "https://texas.public.law/statutes/tex._tax_code_section_34.21"
+    "https://texas.public.law/statutes/tex._tax_code_section_34.21",
+    "https://texas.public.law/statutes/tex._tax_code_section_34.01",
+    "https://statutes.capitol.texas.gov/Docs/TX/htm/TX.34.htm"
    ]
   },
   {
@@ -2523,7 +2596,7 @@
    "investorAccessible": false,
    "maxRate": "N/A",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "N/A",
+   "redemptionPeriod": "Until the May or June tax sale, 4yrs after delinquency; none after the sale",
    "statute": "Utah Code §59-2-1351.1 (final tax sale)",
    "officialSource": "https://auditor.utahcounty.gov/may-tax-sale/policies",
    "onlinePortals": [
@@ -2569,19 +2642,21 @@
     }
    },
    "sources": [
-    "https://auditor.utahcounty.gov/may-tax-sale/policies"
+    "https://auditor.utahcounty.gov/may-tax-sale/policies",
+    "https://emery.utah.gov/wp-content/uploads/2025/04/tax_sale_procedure.pdf",
+    "https://le.utah.gov/Session/2025/bills/introduced/HB0469.pdf"
    ]
   },
   {
    "slug": "vermont",
    "state": "Vermont",
-   "system": "lien",
+   "system": "redeemable-deed",
    "investorAccessible": true,
-   "maxRate": "Up to 12%",
+   "maxRate": "Fixed 1% per month or part (12%/yr) on the full sale price; no rate bid-down",
    "penaltyOrInterest": "interest",
    "redemptionPeriod": "1yr",
    "statute": "32 V.S.A. §5260 (tax sales under ch. 133, §§5251-5263)",
-   "officialSource": "https://guilfordvt.gov/guilford-delinquent-property-tax-sale-information/",
+   "officialSource": "https://legislature.vermont.gov/statutes/section/32/133/05260",
    "onlinePortals": [
     "Town tax collector sites"
    ],
@@ -2625,7 +2700,9 @@
     }
    },
    "sources": [
-    "https://guilfordvt.gov/guilford-delinquent-property-tax-sale-information/"
+    "https://guilfordvt.gov/guilford-delinquent-property-tax-sale-information/",
+    "https://legislature.vermont.gov/statutes/section/32/133/05260",
+    "https://legislature.vermont.gov/statutes/section/32/133/05252"
    ]
   },
   {
@@ -2635,9 +2712,9 @@
    "investorAccessible": false,
    "maxRate": "N/A",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "N/A",
+   "redemptionPeriod": "Owner may redeem any time before the sale; none after",
    "statute": "Va. Code §58.1-3965",
-   "officialSource": "https://law.lis.virginia.gov/",
+   "officialSource": "https://law.lis.virginia.gov/vacode/title58.1/chapter39/section58.1-3965/",
    "onlinePortals": [
     "County sites"
    ],
@@ -2681,7 +2758,8 @@
     }
    },
    "sources": [
-    "https://law.lis.virginia.gov/vacode/title58.1/chapter39/section58.1-3965/"
+    "https://law.lis.virginia.gov/vacode/title58.1/chapter39/section58.1-3965/",
+    "https://law.lis.virginia.gov/vacode/title58.1/chapter39/section58.1-3975/"
    ]
   },
   {
@@ -2691,9 +2769,9 @@
    "investorAccessible": false,
    "maxRate": "N/A",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "N/A",
-   "statute": "RCW §84.64.030",
-   "officialSource": "https://app.leg.wa.gov/",
+   "redemptionPeriod": "Until the day before the sale; after sale, only minors or incompetent owners within 3yrs",
+   "statute": "RCW 84.64.050, 84.64.070, 84.64.080",
+   "officialSource": "https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.070",
    "onlinePortals": [
     "County sites"
    ],
@@ -2737,35 +2815,38 @@
     }
    },
    "sources": [
-    "https://app.leg.wa.gov/rcw/default.aspx?cite=84.64.070"
+    "https://app.leg.wa.gov/rcw/default.aspx?cite=84.64.070",
+    "https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.080",
+    "https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.070",
+    "https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.030"
    ]
   },
   {
    "slug": "west-virginia",
    "state": "West Virginia",
-   "system": "lien",
-   "investorAccessible": false,
-   "maxRate": "12% (1%/mo simple on taxes/charges paid)",
+   "system": "hybrid",
+   "investorAccessible": true,
+   "maxRate": "None on the purchase price; 1%/mo only on later taxes and notice costs the buyer pays (WV Code §11A-3-58)",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "Until tax deed issues (~18mo after Auditor sale)",
-   "statute": "WV Code §11A-3-1",
+   "redemptionPeriod": "Until deed issues; no fixed term (buyer has 120d to request notice; deed 30d+ after notices)",
+   "statute": "WV Code §§11A-3-44 to 11A-3-59",
    "officialSource": "https://code.wvlegislature.gov/11A-3-56/",
    "onlinePortals": [
     "County sheriff sites"
    ],
-   "compositeScore": 5.2,
+   "compositeScore": 4.8,
    "scores": {
     "effectiveYield": {
-     "score": 4,
-     "reasoning": "12% simple on taxes/charges only; auction premium earns nothing (NJ-like drag)"
+     "score": 2,
+     "reasoning": "No return on the bid price; 1%/mo only on later taxes and notice/title costs the buyer pays"
     },
     "penaltyStructure": {
-     "score": 4,
-     "reasoning": "No flat penalty; 1%/mo simple interest per WV Code 11A-3-56"
+     "score": 2,
+     "reasoning": "No flat penalty; the 1%/mo the owner pays on sale-date taxes goes to surplus, not the buyer (11A-3-57)"
     },
     "redemption": {
      "score": 6,
-     "reasoning": "Redeemable until deed issues, roughly 18mo after Auditor sale"
+     "reasoning": "Redeemable until deed issues; no fixed term in the code (11A-3-56)"
     },
     "auctionAccess": {
      "score": 5,
@@ -2795,7 +2876,11 @@
    "sources": [
     "https://code.wvlegislature.gov/11A-3/",
     "https://code.wvlegislature.gov/11A-3-56/",
-    "https://www.monroecountywv.gov/tax-office/delinquent-land-sale/83"
+    "https://www.monroecountywv.gov/tax-office/delinquent-land-sale/83",
+    "https://code.wvlegislature.gov/11A-3-59/",
+    "https://code.wvlegislature.gov/11A-3-45/",
+    "https://code.wvlegislature.gov/11A-3-57/",
+    "https://code.wvlegislature.gov/11A-3-58/"
    ]
   },
   {
@@ -2805,7 +2890,7 @@
    "investorAccessible": false,
    "maxRate": "N/A",
    "penaltyOrInterest": "interest",
-   "redemptionPeriod": "N/A",
+   "redemptionPeriod": "Owner or lien holder may redeem or answer before the in rem judgment",
    "statute": "Wis. Stat. §75.521 (in rem foreclosure of tax liens)",
    "officialSource": "https://www.ocontocountywi.gov/416/In-Rem-Foreclosure-of-Tax-Liens",
    "onlinePortals": [
@@ -2851,7 +2936,8 @@
     }
    },
    "sources": [
-    "https://www.ocontocountywi.gov/416/In-Rem-Foreclosure-of-Tax-Liens"
+    "https://www.ocontocountywi.gov/416/In-Rem-Foreclosure-of-Tax-Liens",
+    "https://docs.legis.wisconsin.gov/statutes/statutes/75/521"
    ]
   },
   {
@@ -2859,10 +2945,10 @@
    "state": "Wyoming",
    "system": "lien",
    "investorAccessible": true,
-   "maxRate": "15% fixed + 3% penalty (random buyer draw; no bid-down)",
-   "penaltyOrInterest": "interest",
+   "maxRate": "15%/yr simple interest plus a one-time 3% of the sale amount (W.S. 39-13-109(e)(iv)(A))",
+   "penaltyOrInterest": "both",
    "redemptionPeriod": "4yr (tax deed application after year 4, bar at year 6)",
-   "statute": "Wyo. Stat. §39-13-108(e)",
+   "statute": "Wyo. Stat. §§39-13-108(e), 39-13-109(e)",
    "officialSource": "https://www.sweetwatercountywy.gov/departments/treasurer/tax_sales_and_redemptions.php",
    "onlinePortals": [
     "County sites"
@@ -2871,7 +2957,7 @@
    "scores": {
     "effectiveYield": {
      "score": 7,
-     "reasoning": "15% fixed + 3% day-one penalty; random draw means rate is never bid down"
+     "reasoning": "15% fixed + 3% day-one penalty; rate is set by statute and never bid down"
     },
     "penaltyStructure": {
      "score": 6,
@@ -2909,7 +2995,8 @@
    "sources": [
     "https://www.albanycountywy.gov/299/Tax-Lien-Sale",
     "https://uintacountywy.gov/632/Certificate-of-Purchase-Details",
-    "https://www.sweetwatercountywy.gov/departments/treasurer/tax_sales_and_redemptions.php"
+    "https://www.sweetwatercountywy.gov/departments/treasurer/tax_sales_and_redemptions.php",
+    "https://wyoleg.gov/statutes/compress/title39.pdf"
    ]
   }
  ]
